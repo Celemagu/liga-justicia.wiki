@@ -2,9 +2,9 @@
 
 1. Clonar proyecto
 2. Instalar dependencias
-....
-npm install
-o
-Yarn install
-
-3. Ejecutar npm star
+...
+_npm install_
+_o_
+_Yarn install_
+...
+3. Ejecutar _npm star_
