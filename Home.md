@@ -10,7 +10,7 @@ Tenemos una descripción de todo lo relacionado con la liga de la justicia
 
 * [Historia](https://github.com/Celemagu/liga-justicia/wiki/Historia)
 * [Ciudades](https://github.com/Celemagu/liga-justicia/wiki/Ciudades)
-* Heroes
+* [Heroes](https://github.com/Celemagu/liga-justicia/wiki/Heroes)
 * Misiones completadas
 * Misiones
 * Villanos
