@@ -8,7 +8,7 @@ Tenemos una descripción de todo lo relacionado con la liga de la justicia
 
 
 
-* Historia
+* [Historia](https://github.com/Celemagu/liga-justicia/wiki/Historia)
 * Ciudades
 * Heroes
 * Misiones completadas
