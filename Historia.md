@@ -5,7 +5,7 @@
 Contamos con una breve historia de batman y superman
 
 
-* Superman
+* [Historia superman](https://github.com/Celemagu/liga-justicia/wiki/Historia-Superman)
 * [Batman](https://github.com/Celemagu/liga-justicia/wiki/Historia-Batman)
 
 
